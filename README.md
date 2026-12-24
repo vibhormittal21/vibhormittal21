@@ -6,30 +6,11 @@ I build AI products with coding agents as my engineering team. My background is 
 
 A private platform for Indian index options that I took from first build to first live trade in four weeks. It collects market data, tests strategies on past data, and places and monitors real orders. I decide what gets built, how it is checked and when it is released. AI agents (Claude Code) write the code.
 
-```mermaid
-flowchart LR
-    A[Market data] --> B[Data checks]
-    B --> C[Strategy testing]
-    C -->|Evidence is strong enough| D[Paper trading]
-    D -->|I approve| E[Live trading]
-    E --> F[Monitoring and alerts]
-    F ~~~ Z["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    style Z fill:none,stroke:none,color:transparent
-```
+![Market data, data checks, strategy testing, paper trading if the evidence is strong enough, my approval, live trading, monitoring and alerts](platform.svg)
 
 ### How a change gets released
 
-```mermaid
-flowchart LR
-    A[I set the requirement] --> B[Agent builds it in an isolated copy]
-    B --> C[Automated tests]
-    C --> D[Side-by-side comparison with the live version]
-    D --> E{I approve?}
-    E -->|Yes| F[Release with a rollback plan]
-    E -->|No| B
-    F ~~~ Z["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    style Z fill:none,stroke:none,color:transparent
-```
+![I set the requirement, agent builds it in an isolated copy, automated tests, side-by-side comparison with the live version, I approve or send it back, release with a rollback plan](release.svg)
 
 ### What I learned about working with AI agents
 
