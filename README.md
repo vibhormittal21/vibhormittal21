@@ -13,6 +13,8 @@ flowchart LR
     C -->|Evidence is strong enough| D[Paper trading]
     D -->|I approve| E[Live trading]
     E --> F[Monitoring and alerts]
+    F ~~~ Z["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    style Z fill:none,stroke:none,color:transparent
 ```
 
 ### How a change gets released
@@ -25,6 +27,8 @@ flowchart LR
     D --> E{I approve?}
     E -->|Yes| F[Release with a rollback plan]
     E -->|No| B
+    F ~~~ Z["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    style Z fill:none,stroke:none,color:transparent
 ```
 
 ### What I learned about working with AI agents
